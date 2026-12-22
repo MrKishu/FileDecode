@@ -1,0 +1,901 @@
+:where(.pagerip-scope) :where([data-pagerip-root="body"]) {
+  display: block;
+  margin: 8px;
+}
+
+:where(.pagerip-scope) :where([data-pagerip-root="html"]) {
+  display: block;
+}
+
+:where(.pagerip-scope) :where([data-pagerip-root="head"]) {
+  display: none;
+}
+
+.pagerip-scope {
+  line-height: 1.5;
+  font-feature-settings: normal;
+  --background: 0 0% 100%;
+  --foreground: 240 10% 3.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 240 10% 3.9%;
+  --primary: 240 5.9% 10%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 240 4.8% 95.9%;
+  --muted-foreground: 240 3.8% 46.1%;
+  --accent: 240 4.8% 95.9%;
+  --accent-foreground: 240 5.9% 10%;
+  --border: 240 5.9% 90%;
+  --input: 240 5.9% 90%;
+  --ring: 240 10% 3.9%;
+  --radius: .5rem;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-ring-inset: ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / .5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-backdrop-blur: ;
+  --tw-backdrop-brightness: ;
+  --tw-backdrop-contrast: ;
+  --tw-backdrop-grayscale: ;
+  --tw-backdrop-hue-rotate: ;
+  --tw-backdrop-invert: ;
+  --tw-backdrop-opacity: ;
+  --tw-backdrop-saturate: ;
+  --tw-backdrop-sepia: ;
+}
+
+:where(.pagerip-scope) :is(*), :where(.pagerip-scope) :is(*)::before, :where(.pagerip-scope) :is(*)::after {
+  box-sizing: border-box;
+  border-width: 0px;
+  border-style: solid;
+  border-color: rgb(229, 231, 235);
+}
+
+:where(.pagerip-scope) :is(:is(body,:where([data-pagerip-root="body"]))) {
+  margin: 0px;
+  line-height: inherit;
+}
+
+:where(.pagerip-scope) :is(h1), :where(.pagerip-scope) :is(h2), :where(.pagerip-scope) :is(h3), :where(.pagerip-scope) :is(h4), :where(.pagerip-scope) :is(h5), :where(.pagerip-scope) :is(h6) {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+:where(.pagerip-scope) :is(a) {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+:where(.pagerip-scope) :is(button), :where(.pagerip-scope) :is(input), :where(.pagerip-scope) :is(optgroup), :where(.pagerip-scope) :is(select), :where(.pagerip-scope) :is(textarea) {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  margin: 0px;
+  padding: 0px;
+}
+
+:where(.pagerip-scope) :is(button), :where(.pagerip-scope) :is(select) {
+  text-transform: none;
+}
+
+:where(.pagerip-scope) :is(button), :where(.pagerip-scope) :is([type="button"]), :where(.pagerip-scope) :is([type="reset"]), :where(.pagerip-scope) :is([type="submit"]) {
+  appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+
+:where(.pagerip-scope) :is(*)::-webkit-inner-spin-button, :where(.pagerip-scope) :is(*)::-webkit-outer-spin-button {
+  height: auto;
+}
+
+:where(.pagerip-scope) :is(*)::-webkit-search-decoration {
+  appearance: none;
+}
+
+:where(.pagerip-scope) :is(*)::-webkit-file-upload-button {
+  appearance: button;
+  font: inherit;
+}
+
+:where(.pagerip-scope) :is(blockquote), :where(.pagerip-scope) :is(dl), :where(.pagerip-scope) :is(dd), :where(.pagerip-scope) :is(h1), :where(.pagerip-scope) :is(h2), :where(.pagerip-scope) :is(h3), :where(.pagerip-scope) :is(h4), :where(.pagerip-scope) :is(h5), :where(.pagerip-scope) :is(h6), :where(.pagerip-scope) :is(hr), :where(.pagerip-scope) :is(figure), :where(.pagerip-scope) :is(p), :where(.pagerip-scope) :is(pre) {
+  margin: 0px;
+}
+
+:where(.pagerip-scope) :is(input)::placeholder, :where(.pagerip-scope) :is(textarea)::placeholder {
+  opacity: 1;
+  color: rgb(156, 163, 175);
+}
+
+:where(.pagerip-scope) :is(button), :where(.pagerip-scope) :is([role="button"]) {
+  cursor: pointer;
+}
+
+:where(.pagerip-scope) :is(img), :where(.pagerip-scope) :is(svg), :where(.pagerip-scope) :is(video), :where(.pagerip-scope) :is(canvas), :where(.pagerip-scope) :is(audio), :where(.pagerip-scope) :is(iframe), :where(.pagerip-scope) :is(embed), :where(.pagerip-scope) :is(object) {
+  display: block;
+  vertical-align: middle;
+}
+
+:where(.pagerip-scope) :is(*) {
+  border-color: hsl(var(--border));
+}
+
+:where(.pagerip-scope) :is(:is(body,:where([data-pagerip-root="body"]))) {
+  background-color: hsl(var(--background));
+  font-family: var(--font-sans);
+  color: hsl(var(--foreground));
+}
+
+:where(.pagerip-scope) :is(*), :where(.pagerip-scope) :is(*)::before, :where(.pagerip-scope) :is(*)::after {
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-ring-inset: ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / .5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-backdrop-blur: ;
+  --tw-backdrop-brightness: ;
+  --tw-backdrop-contrast: ;
+  --tw-backdrop-grayscale: ;
+  --tw-backdrop-hue-rotate: ;
+  --tw-backdrop-invert: ;
+  --tw-backdrop-opacity: ;
+  --tw-backdrop-saturate: ;
+  --tw-backdrop-sepia: ;
+}
+
+:where(.pagerip-scope) :is(*)::backdrop {
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-ring-inset: ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / .5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-backdrop-blur: ;
+  --tw-backdrop-brightness: ;
+  --tw-backdrop-contrast: ;
+  --tw-backdrop-grayscale: ;
+  --tw-backdrop-hue-rotate: ;
+  --tw-backdrop-invert: ;
+  --tw-backdrop-opacity: ;
+  --tw-backdrop-saturate: ;
+  --tw-backdrop-sepia: ;
+}
+
+:where(.pagerip-scope) :is(.container) {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  :where(.pagerip-scope) :is(.container) {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  :where(.pagerip-scope) :is(.container) {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :where(.pagerip-scope) :is(.container) {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :where(.pagerip-scope) :is(.container) {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  :where(.pagerip-scope) :is(.container) {
+    max-width: 1536px;
+  }
+}
+
+:where(.pagerip-scope) :is(.fixed) {
+  position: fixed;
+}
+
+:where(.pagerip-scope) :is(.relative) {
+  position: relative;
+}
+
+:where(.pagerip-scope) :is(.left-0) {
+  left: 0px;
+}
+
+:where(.pagerip-scope) :is(.right-0) {
+  right: 0px;
+}
+
+:where(.pagerip-scope) :is(.top-0) {
+  top: 0px;
+}
+
+:where(.pagerip-scope) :is(.z-50) {
+  z-index: 50;
+}
+
+:where(.pagerip-scope) :is(.mx-auto) {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+:where(.pagerip-scope) :is(.mb-10) {
+  margin-bottom: 2.5rem;
+}
+
+:where(.pagerip-scope) :is(.mb-16) {
+  margin-bottom: 4rem;
+}
+
+:where(.pagerip-scope) :is(.mb-2) {
+  margin-bottom: 0.5rem;
+}
+
+:where(.pagerip-scope) :is(.mb-4) {
+  margin-bottom: 1rem;
+}
+
+:where(.pagerip-scope) :is(.mb-6) {
+  margin-bottom: 1.5rem;
+}
+
+:where(.pagerip-scope) :is(.mt-1) {
+  margin-top: 0.25rem;
+}
+
+:where(.pagerip-scope) :is(.mt-8) {
+  margin-top: 2rem;
+}
+
+:where(.pagerip-scope) :is(.flex) {
+  display: flex;
+}
+
+:where(.pagerip-scope) :is(.inline-flex) {
+  display: inline-flex;
+}
+
+:where(.pagerip-scope) :is(.grid) {
+  display: grid;
+}
+
+:where(.pagerip-scope) :is(.hidden) {
+  display: none;
+}
+
+:where(.pagerip-scope) :is(.h-10) {
+  height: 2.5rem;
+}
+
+:where(.pagerip-scope) :is(.h-12) {
+  height: 3rem;
+}
+
+:where(.pagerip-scope) :is(.h-16) {
+  height: 4rem;
+}
+
+:where(.pagerip-scope) :is(.h-4) {
+  height: 1rem;
+}
+
+:where(.pagerip-scope) :is(.h-5) {
+  height: 1.25rem;
+}
+
+:where(.pagerip-scope) :is(.h-6) {
+  height: 1.5rem;
+}
+
+:where(.pagerip-scope) :is(.h-8) {
+  height: 2rem;
+}
+
+:where(.pagerip-scope) :is(.min-h-screen) {
+  min-height: 100vh;
+}
+
+:where(.pagerip-scope) :is(.w-12) {
+  width: 3rem;
+}
+
+:where(.pagerip-scope) :is(.w-16) {
+  width: 4rem;
+}
+
+:where(.pagerip-scope) :is(.w-4) {
+  width: 1rem;
+}
+
+:where(.pagerip-scope) :is(.w-5) {
+  width: 1.25rem;
+}
+
+:where(.pagerip-scope) :is(.w-6) {
+  width: 1.5rem;
+}
+
+:where(.pagerip-scope) :is(.w-8) {
+  width: 2rem;
+}
+
+:where(.pagerip-scope) :is(.max-w-3xl) {
+  max-width: 48rem;
+}
+
+:where(.pagerip-scope) :is(.max-w-5xl) {
+  max-width: 64rem;
+}
+
+:where(.pagerip-scope) :is(.cursor-pointer) {
+  cursor: pointer;
+}
+
+:where(.pagerip-scope) :is(.grid-cols-1) {
+  grid-template-columns: repeat(1, minmax(0px, 1fr));
+}
+
+:where(.pagerip-scope) :is(.flex-col) {
+  flex-direction: column;
+}
+
+:where(.pagerip-scope) :is(.items-center) {
+  align-items: center;
+}
+
+:where(.pagerip-scope) :is(.justify-center) {
+  justify-content: center;
+}
+
+:where(.pagerip-scope) :is(.justify-between) {
+  justify-content: space-between;
+}
+
+:where(.pagerip-scope) :is(.gap-2) {
+  gap: 0.5rem;
+}
+
+:where(.pagerip-scope) :is(.gap-4) {
+  gap: 1rem;
+}
+
+:where(.pagerip-scope) :is(.gap-8) {
+  gap: 2rem;
+}
+
+:where(.pagerip-scope) :is(.rounded-full) {
+  border-radius: 9999px;
+}
+
+:where(.pagerip-scope) :is(.rounded-lg) {
+  border-radius: var(--radius);
+}
+
+:where(.pagerip-scope) :is(.rounded-md) {
+  border-radius: calc(var(--radius) - 2px);
+}
+
+:where(.pagerip-scope) :is(.rounded-xl) {
+  border-radius: 0.75rem;
+}
+
+:where(.pagerip-scope) :is(.border) {
+  border-width: 1px;
+}
+
+:where(.pagerip-scope) :is(.border-2) {
+  border-width: 2px;
+}
+
+:where(.pagerip-scope) :is(.border-b) {
+  border-bottom-width: 1px;
+}
+
+:where(.pagerip-scope) :is(.border-dashed) {
+  border-style: dashed;
+}
+
+:where(.pagerip-scope) :is(.border-border) {
+  border-color: hsl(var(--border));
+}
+
+:where(.pagerip-scope) :is(.border-input) {
+  border-color: hsl(var(--input));
+}
+
+:where(.pagerip-scope) :is(.bg-background) {
+  background-color: hsl(var(--background));
+}
+
+:where(.pagerip-scope) :is(.bg-background\/80) {
+  background-color: hsl(var(--background) / .8);
+}
+
+:where(.pagerip-scope) :is(.bg-card) {
+  background-color: hsl(var(--card));
+}
+
+:where(.pagerip-scope) :is(.bg-primary) {
+  background-color: hsl(var(--primary));
+}
+
+:where(.pagerip-scope) :is(.bg-primary\/10) {
+  background-color: hsl(var(--primary) / .1);
+}
+
+:where(.pagerip-scope) :is(.bg-secondary) {
+  background-color: hsl(var(--secondary));
+}
+
+:where(.pagerip-scope) :is(.p-12) {
+  padding: 3rem;
+}
+
+:where(.pagerip-scope) :is(.p-6) {
+  padding: 1.5rem;
+}
+
+:where(.pagerip-scope) :is(.px-3) {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+:where(.pagerip-scope) :is(.px-4) {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+:where(.pagerip-scope) :is(.py-2) {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+:where(.pagerip-scope) :is(.pb-12) {
+  padding-bottom: 3rem;
+}
+
+:where(.pagerip-scope) :is(.pt-24) {
+  padding-top: 6rem;
+}
+
+:where(.pagerip-scope) :is(.text-center) {
+  text-align: center;
+}
+
+:where(.pagerip-scope) :is(.text-5xl) {
+  font-size: 3rem;
+  line-height: 1;
+}
+
+:where(.pagerip-scope) :is(.text-lg) {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+:where(.pagerip-scope) :is(.text-sm) {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+:where(.pagerip-scope) :is(.text-xl) {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+:where(.pagerip-scope) :is(.text-xs) {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+:where(.pagerip-scope) :is(.font-bold) {
+  font-weight: 700;
+}
+
+:where(.pagerip-scope) :is(.font-medium) {
+  font-weight: 500;
+}
+
+:where(.pagerip-scope) :is(.font-semibold) {
+  font-weight: 600;
+}
+
+:where(.pagerip-scope) :is(.leading-relaxed) {
+  line-height: 1.625;
+}
+
+:where(.pagerip-scope) :is(.tracking-tight) {
+  letter-spacing: -0.025em;
+}
+
+:where(.pagerip-scope) :is(.text-amber-500) {
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity));
+}
+
+:where(.pagerip-scope) :is(.text-card-foreground) {
+  color: hsl(var(--card-foreground));
+}
+
+:where(.pagerip-scope) :is(.text-foreground) {
+  color: hsl(var(--foreground));
+}
+
+:where(.pagerip-scope) :is(.text-muted-foreground) {
+  color: hsl(var(--muted-foreground));
+}
+
+:where(.pagerip-scope) :is(.text-primary) {
+  color: hsl(var(--primary));
+}
+
+:where(.pagerip-scope) :is(.text-primary-foreground) {
+  color: hsl(var(--primary-foreground));
+}
+
+:where(.pagerip-scope) :is(.text-primary\/60) {
+  color: hsl(var(--primary) / .6);
+}
+
+:where(.pagerip-scope) :is(.shadow-sm) {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / .05);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow);
+}
+
+:where(.pagerip-scope) :is(.backdrop-blur-md) {
+  --tw-backdrop-blur: blur(12px);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}
+
+:where(.pagerip-scope) :is(.transition-all) {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 0.15s;
+}
+
+:where(.pagerip-scope) :is(.transition-colors) {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 0.15s;
+}
+
+:where(.pagerip-scope) :is(.transition-shadow) {
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 0.15s;
+}
+
+:where(.pagerip-scope) :is(.transition-transform) {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 0.15s;
+}
+
+:where(.pagerip-scope) :is(.duration-200) {
+  transition-duration: 0.2s;
+}
+
+@keyframes enter {
+  0% {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0),var(--tw-enter-translate-y, 0),0) scale3d(var(--tw-enter-scale, 1),var(--tw-enter-scale, 1),var(--tw-enter-scale, 1)) rotate(var(--tw-enter-rotate, 0));
+  }
+}
+
+:where(.pagerip-scope) :is(.animate-in) {
+  animation-name: enter;
+  animation-duration: 0.15s;
+}
+
+:where(.pagerip-scope) :is(.duration-200) {
+  animation-duration: 0.2s;
+}
+
+:where(.pagerip-scope) :is(.animate-in) {
+  animation: 0.5s ease-out 0s 1 normal both running fadeIn;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
+
+:where(.pagerip-scope) :is(.hover\:border-primary\/50:hover) {
+  border-color: hsl(var(--primary) / .5);
+}
+
+:where(.pagerip-scope) :is(.hover\:bg-accent:hover) {
+  background-color: hsl(var(--accent));
+}
+
+:where(.pagerip-scope) :is(.hover\:bg-accent\/50:hover) {
+  background-color: hsl(var(--accent) / .5);
+}
+
+:where(.pagerip-scope) :is(.hover\:text-accent-foreground:hover) {
+  color: hsl(var(--accent-foreground));
+}
+
+:where(.pagerip-scope) :is(.hover\:opacity-90:hover) {
+  opacity: 0.9;
+}
+
+:where(.pagerip-scope) :is(.hover\:shadow-md:hover) {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / .1), 0 2px 4px -2px rgb(0 0 0 / .1);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000),var(--tw-ring-shadow, 0 0 #0000),var(--tw-shadow);
+}
+
+:where(.pagerip-scope) :is(.focus-visible\:outline-none:focus-visible) {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+:where(.pagerip-scope) :is(.focus-visible\:ring-1:focus-visible) {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow, 0 0 #0000);
+}
+
+:where(.pagerip-scope) :is(.focus-visible\:ring-ring:focus-visible) {
+  --tw-ring-color: hsl(var(--ring));
+}
+
+:where(.pagerip-scope) :is(.group:hover .group-hover\:scale-110) {
+  --tw-scale-x: 1.1;
+  --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skew(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+@media (min-width: 640px) {
+  :where(.pagerip-scope) :is(.sm\:text-7xl) {
+    font-size: 4.5rem;
+    line-height: 1;
+  }
+}
+
+@media (min-width: 768px) {
+  :where(.pagerip-scope) :is(.md\:grid-cols-3) {
+    grid-template-columns: repeat(3, minmax(0px, 1fr));
+  }
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container) {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 9999;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container a.watermark) {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.75rem;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  font-family: Inter, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 4px 16px, rgba(0, 0, 0, 0.1) 0px 1px 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container a.watermark:hover) {
+  transform: translateY(-1px);
+  background: rgba(0, 0, 0, 0.9);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: rgba(0, 0, 0, 0.2) 0px 8px 24px, rgba(0, 0, 0, 0.15) 0px 2px 8px;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .made-with) {
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .spacer) {
+  margin-left: 0.15em;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .blink) {
+  margin-left: 0.15em;
+  font-weight: 600;
+  background: linear-gradient(135deg, rgb(255, 255, 255), rgb(224, 224, 224)) padding-box text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  transition: 0.3s;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container a.watermark:hover .blink) {
+  background: linear-gradient(135deg, rgb(255, 255, 255), rgb(240, 240, 240)) padding-box text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container a.watermark:hover .made-with) {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .divider) {
+  margin: 0px 0.6rem;
+  width: 1px;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 0.5px;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .close-button) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+  transition: 0.2s;
+  padding: 0.1rem 0.2rem;
+  border-radius: 4px;
+  margin-left: 0.1rem;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .close-button:hover) {
+  color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .close-button)::before {
+  content: "×";
+  font-weight: bold;
+  line-height: 1;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container .subtitle) {
+  height: 1em;
+  margin-top: 0.5rem;
+  font-family: Inter, sans-serif;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  pointer-events: none;
+}
+
+:where(.pagerip-scope) :is(#blink-badge-container:hover .subtitle) {
+  opacity: 1;
+  transform: translateY(0px);
+}
+
+:where(.pagerip-scope) :is(.blink-seo-text) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0px, 0px, 0px, 0px);
+  white-space: nowrap;
+  border: 0px;
+}
+
+@media (max-width: 480px) {
+  :where(.pagerip-scope) :is(#blink-badge-container) {
+    bottom: 12px;
+    right: 12px;
+  }
+  :where(.pagerip-scope) :is(#blink-badge-container a.watermark) {
+    font-size: 13px;
+    padding: 0.45rem 0.65rem;
+    border-radius: 14px;
+  }
+  :where(.pagerip-scope) :is(#blink-badge-container .subtitle) {
+    font-size: 10px;
+    margin-top: 0.4rem;
+  }
+  :where(.pagerip-scope) :is(#blink-badge-container .close-button) {
+    font-size: 12px;
+    padding: 0.05rem 0.15rem;
+  }
+  :where(.pagerip-scope) :is(#blink-badge-container .divider) {
+    height: 12px;
+    margin: 0px 0.5rem;
+  }
+}
+/* Center the complete website */
+.pagerip-scope {
+    width: 100% !important;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+/* Keep the main content centered */
+.pagerip-scope #root {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Center the hero and upload section */
+.pagerip-scope .animate-in {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Center the feature cards */
+.pagerip-scope .grid {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* FileDecode generated report */
+:where(.pagerip-scope) .filedecode-report {
+  overflow-wrap: anywhere;
+}
+:where(.pagerip-scope) .filedecode-report h1,
+:where(.pagerip-scope) .filedecode-report h2,
+:where(.pagerip-scope) .filedecode-report h3 {
+  color: hsl(var(--foreground));
+  line-height: 1.35;
+}
+:where(.pagerip-scope) .filedecode-report h2 {
+  padding-top: 1rem;
+  border-top: 1px solid hsl(var(--border, 240 5.9% 90%));
+}
+:where(.pagerip-scope) .filedecode-report li {
+  padding-left: 0.15rem;
+}
+/* Space between feature cards and generated report */
+:where(.pagerip-scope) #report {
+  margin-top: 3rem;
+}

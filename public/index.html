@@ -1,0 +1,140 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FileDecode</title><link rel="stylesheet" href="1.css"></head><body>
+<div class="pagerip-scope"
+     style="display:block;width:100%;max-width:100%;margin:0 auto;box-sizing:border-box"><div data-pagerip-root="body">
+    <div id="root"><div class="min-h-screen bg-background text-foreground"><nav
+          class="fixed top-0 left-0 right-0 z-50 border-b bg-background/80 backdrop-blur-md"
+        ><div class="container mx-auto px-4 h-16 flex items-center justify-between"><div class="flex items-center gap-2"><div
+                class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center"
+              ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-file-text w-5 h-5 text-primary-foreground"
+                  aria-hidden="true"
+                ><path
+                    d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                  ></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg></div><span class="font-bold text-xl tracking-tight">FileDecode</span></div><!-- <div class="flex items-center gap-4"><button
+                class="inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:opacity-90 h-10 px-4 py-2 gap-2"
+              ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-log-in w-4 h-4"
+                  aria-hidden="true"
+                ><path d="m10 17 5-5-5-5"></path><path d="M15 12H3"></path><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path></svg>Login</button></div> --></div></nav><div class="min-h-screen pt-24 pb-12 flex flex-col items-center"><div class="text-center max-w-3xl px-4 mb-16 animate-in"><h1 class="text-5xl sm:text-7xl font-bold tracking-tight mb-6">Documents to <span class="text-primary/60">Insights</span> in seconds.</h1><p class="text-xl text-muted-foreground mb-10">Instantly analyze your uploaded document, extracting and presenting key details and actionable information in a clean web interface.</p><div
+              class="rounded-xl bg-card text-card-foreground shadow-sm relative p-12 border-2 border-dashed transition-all duration-200 group cursor-pointer border-border hover:border-primary/50 hover:bg-accent/50"
+            ><input
+                id="file-upload"
+                class="hidden"
+                accept=".pdf"
+                type="file"
+                value=""
+              ><div class="flex flex-col items-center gap-4 text-center"><div
+                  class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center group-hover:scale-110 transition-transform"
+                ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-upload w-8 h-8 text-primary"
+                    aria-hidden="true"
+                  ><path d="M12 3v12"></path><path d="m17 8-5-5-5 5"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path></svg></div><div><p class="text-lg font-semibold">Click or drag file to upload</p><p class="text-sm text-muted-foreground mt-1">PDF [MAX 10MB]</p></div></div></div><div class="mt-8 flex items-center justify-center gap-4"><!-- <p class="text-sm text-muted-foreground">Don't have a file handy?</p><button
+                class="inline-flex items-center justify-center font-medium transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-8 px-3 text-xs rounded-full gap-2"
+              ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-zap w-4 h-4 text-amber-500"
+                  aria-hidden="true"
+                ><path
+                    d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                  ></path></svg>Try 2026 Planner Example</button> --></div></div><div
+            class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl"
+          ><div
+              class="rounded-xl border bg-card text-card-foreground shadow-sm p-6 hover:shadow-md transition-shadow"
+            ><div
+                class="w-12 h-12 rounded-lg bg-secondary flex items-center justify-center mb-4"
+              ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-sparkles w-6 h-6"
+                  aria-hidden="true"
+                ><path
+                    d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"
+                  ></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg></div><h3 class="font-bold text-lg mb-2">AI Summary</h3><p class="text-sm text-muted-foreground leading-relaxed">Get a concise, high-level overview of any document without reading pages of text.</p></div><div
+              class="rounded-xl border bg-card text-card-foreground shadow-sm p-6 hover:shadow-md transition-shadow"
+            ><div
+                class="w-12 h-12 rounded-lg bg-secondary flex items-center justify-center mb-4"
+              ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-zap w-6 h-6"
+                  aria-hidden="true"
+                ><path
+                    d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                  ></path></svg></div><h3 class="font-bold text-lg mb-2">Actionable Items</h3><p class="text-sm text-muted-foreground leading-relaxed">Automatically extract tasks, deadlines, and key dates to stay on top of your work.</p></div><div
+              class="rounded-xl border bg-card text-card-foreground shadow-sm p-6 hover:shadow-md transition-shadow"
+            ><div
+                class="w-12 h-12 rounded-lg bg-secondary flex items-center justify-center mb-4"
+              ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-shield w-6 h-6"
+                  aria-hidden="true"
+                ><path
+                    d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+                  ></path></svg></div><h3 class="font-bold text-lg mb-2">Secure &amp; Private</h3><p class="text-sm text-muted-foreground leading-relaxed">Your files are processed securely and your data remains your own.</p></div></div></div></div></div>
+  <br><br><br>
+
+ <!-- <div id="blink-badge-container" class="badge-container"><a
+        href="https://blink.new?ref=blink-badge&amp;src=file-insight-app-5a0a9kgw"
+        target="_blank"
+        rel="noopener"
+        class="watermark"
+      ><span class="made-with">Made with</span><span class="spacer"> </span><span class="blink">Blink</span><span class="blink-seo-text">Blink - The world's #1 AI fullstack engineer for building beautiful and functional websites, web apps, and mobile apps. Create production-ready applications with modern design, animations, and complete user experience. Integrate easily with Supabase, Firebase, Stripe, and more. Publish your app to the web in one click.</span><div class="divider"></div><div class="close-button" title="Hide badge"></div> --><!-- </a><div class="subtitle">The AI App Builder</div> --></div></div></div>
+      
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script><script src="app.js"></script></body></html>
